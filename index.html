@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Card</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Studio Background -->
+  <div class="studio-bg"></div>
+
+  <!-- Ceiling Lights -->
+  <div class="ceiling-lights"></div>
+
+  <!-- Start Overlay -->
+  <div id="startOverlay" class="start-overlay">
+    <h1>Happy Birthday Nathan!</h1>
+    <button id="startButton">Click Here To Start</button>
+  </div>
+
+  <!-- Interaction Hint -->
+  <div class="interaction-hint" id="interactionHint">
+    Hover your mouse over things to interact with them!
+  </div>
+
+  <!-- Background Music -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="media/background.mp3" type="audio/mp3">
+  </audio>
+
+  <!-- Music Notes -->
+  <div class="music-notes" id="musicNotes">
+    <div class="note">♪</div>
+    <div class="note">♫</div>
+    <div class="note">♬</div>
+  </div>
+
+  <!-- Vinyl Player -->
+  <div class="vinyl-wrapper">
+    <div class="vinyl-hotspot" id="vinylHotspot"></div>
+  </div>
+
+  <!-- TV Container -->
+  <div class="tv-wrapper">
+
+    <!-- TV Antenna -->
+    <div class="tv-antenna">
+      <div class="antenna-base">
+        <div class="antenna-left"><div class="antenna-tip"></div></div>
+        <div class="antenna-right"><div class="antenna-tip"></div></div>
+      </div>
+    </div>
+
+    <!-- TV Body & Screen -->
+    <div class="tv-body">
+      <div class="tv-screen blank" id="tvScreen">
+
+        <!-- Static Video -->
+        <video id="tvStatic" loop preload="auto">
+          <source src="media/static.mp4" type="video/mp4">
+        </video>
+
+        <!-- Main Video -->
+        <video id="mainVideo" preload="auto">
+          <source src="media/mainVideo.mp4" type="video/mp4">
+        </video>
+
+      </div>
+    </div>
+
+    <!-- TV Text -->
+    <div class="tv-text" id="tvText">
+      Hmmmm....Maybe you should try turning it off then on?
+    </div>
+
+  </div>
+
+  <!-- Remote -->
+  <div class="remote" id="remote">
+    <div class="remote-body">
+
+      <!-- Top Controls -->
+      <div class="remote-top">
+        <button class="btn power on" id="onBtn">ON</button>
+        <button class="btn control" id="backBtn">⤺</button>
+        <button class="btn control" id="homeBtn">⌂</button>
+        <button class="btn power off" id="offBtn">OFF</button>
+      </div>
+
+      <!-- Directional Pad -->
+      <div class="remote-dpad">
+        <button class="btn arrow up" id="upBtn">▲</button>
+        <button class="btn arrow left" id="leftBtn">◀</button>
+        <button class="btn ok" id="okBtn">OK</button>
+        <button class="btn arrow right" id="rightBtn">▶</button>
+        <button class="btn arrow down" id="downBtn">▼</button>
+      </div>
+
+      <!-- Playback Controls -->
+      <div class="remote-playback">
+        <button class="btn" id="prevBtn">⏮️</button>
+        <button class="btn" id="playBtn">▶️</button>
+        <button class="btn" id="pauseBtn">⏸️</button>
+        <button class="btn" id="nextBtn">⏭️</button>
+      </div>
+
+      <!-- Volume Controls -->
+      <div class="remote-volume">
+        <button class="btn" id="volUpBtn">🔊</button>
+        <button class="btn" id="volDownBtn">🔉</button>
+        <button class="btn" id="muteBtn">🔇</button>
+        <button class="btn" id="fullscreenBtn">⛶</button>
+      </div>
+
+      <!-- Number Pad -->
+      <div class="remote-numbers">
+        <button class="btn numBtn">1</button>
+        <button class="btn numBtn">2</button>
+        <button class="btn numBtn">3</button>
+        <button class="btn numBtn">4</button>
+        <button class="btn numBtn">5</button>
+        <button class="btn numBtn">6</button>
+        <button class="btn numBtn">7</button>
+        <button class="btn numBtn">8</button>
+        <button class="btn numBtn">9</button>
+        <button class="btn numBtn">0</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Labubu Hotspot -->
+  <div class="labubu-hotspot" id="labubuHotspot"></div>
+
+  <!-- Cat Hotspot -->
+  <div class="cat-hotspot" id="catHotspot"></div>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+
+</body>
+</html>
